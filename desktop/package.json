@@ -13,7 +13,7 @@
     "build": "node ../scripts/build-desktop.mjs"
   },
   "dependencies": {
-    "koffi": "3.3.2"
+    "koffi": "3.3.8"
   },
   "devDependencies": {
     "electron": "44.9.1",
